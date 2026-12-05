@@ -25,7 +25,7 @@ Produzir estragou minha escuta de um jeito bom: agora eu desmonto a faixa em vez
 ## 🎮 Jogos
 
 - **osu!** (standard/Mania): subindo rápido, mapeando as minhas próprias faixas.
-- [![osu! stats](https://osu-stats-card.vercel.app/api/your_username)](https://osu.ppy.sh/users/Guichin1)
+[![osu! stats](https://osu-stats-card.vercel.app/api/Guichin1)](https://osu.ppy.sh/users/Guichin1)
 - **TETR.IO**: [guichin1](https://ch.tetr.io/u/guichin1). Meu gargalo é a finesse, e eu sei disso.
 - **Favoritos:** RimWorld, Noita, Risk of Rain 2.
 - **Fraqueza assumida:** jogos de engenharia (Besiege, BeamNG, Trailmakers).
